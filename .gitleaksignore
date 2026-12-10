@@ -1,0 +1,5 @@
+]633;E;echo "# Credentials exposed in the import commit and rotated in Part M.";12fa1a3b-ce8f-47e1-a06b-ff40433fa4d7]633;C# Credentials exposed in the import commit and rotated in Part M.
+f1d323bb1d2111535270bbd0afe1bb7498fa6307:app/reporte_auditoria.py:reportaudit-hardcoded-credential:21
+f1d323bb1d2111535270bbd0afe1bb7498fa6307:app/reporte_auditoria.py:reportaudit-hardcoded-credential:22
+c43f0e5c0e1a010f1d5b5103f6f407b5514d1238:app/reporte_auditoria.py:reportaudit-hardcoded-credential:21
+c43f0e5c0e1a010f1d5b5103f6f407b5514d1238:app/reporte_auditoria.py:reportaudit-hardcoded-credential:22
